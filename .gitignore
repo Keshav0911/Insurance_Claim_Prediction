@@ -1,0 +1,9 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+.venv/
+env/
+# dataset is too large for GitHub (115 MB) - see data/README.md
+data/train.csv
+data/*.zip
