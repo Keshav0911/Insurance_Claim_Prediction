@@ -84,8 +84,8 @@ PRCP-1010-InsClaimPred/
 ## 🚀 How to Run
 
 ```bash
-git clone https://github.com/<your-username>/PRCP-1010-InsClaimPred.git
-cd PRCP-1010-InsClaimPred
+git clone https://github.com/Keshav0911/Insurance_Claim_Prediction.git
+cd Insurance_Claim_Prediction
 pip install -r requirements.txt
 # put train.csv in data/ (see data/README.md)
 jupyter notebook PRCP-1010-InsClaimPred.ipynb     # Restart & Run All (~10 min on 2 CPU cores)
